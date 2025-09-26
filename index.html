@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Business Lead Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header-content">
+            <button class="theme-toggle" onclick="toggleTheme()">
+                <i class="fas fa-moon"></i>
+            </button>
+            
+            <div class="icon-wrapper">
+                <i class="fas fa-search-dollar"></i>
+            </div>
+            <h1>Local Business Lead Generator</h1>
+            <p>Find businesses without websites and turn them into web development gigs</p>
+        </div>
+
+        <div class="search-section">
+            <div class="input-section">
+                <div class="input-group">
+                    <label><i class="fas fa-map-marker-alt"></i> Location</label>
+                    <input type="text" id="locationInput" placeholder="Enter city, state, or country" list="locationSuggestions">
+                    <datalist id="locationSuggestions">
+                        <!-- Nigeria -->
+                        <option value="Lagos, Nigeria">Lagos, Nigeria</option>
+                        <option value="Abuja, Nigeria">Abuja, Nigeria</option>
+                        <option value="Port Harcourt, Nigeria">Port Harcourt, Nigeria</option>
+                        <option value="Kano, Nigeria">Kano, Nigeria</option>
+                        <option value="Ibadan, Nigeria">Ibadan, Nigeria</option>
+                        <option value="Benin City, Nigeria">Benin City, Nigeria</option>
+                        <option value="Kaduna, Nigeria">Kaduna, Nigeria</option>
+                        
+                        <!-- USA -->
+                        <option value="New York, NY, USA">New York, NY, USA</option>
+                        <option value="Los Angeles, CA, USA">Los Angeles, CA, USA</option>
+                        <option value="Chicago, IL, USA">Chicago, IL, USA</option>
+                        <option value="Houston, TX, USA">Houston, TX, USA</option>
+                        <option value="Miami, FL, USA">Miami, FL, USA</option>
+                        <option value="Atlanta, GA, USA">Atlanta, GA, USA</option>
+                        <option value="Boston, MA, USA">Boston, MA, USA</option>
+                        
+                        <!-- UK -->
+                        <option value="London, UK">London, UK</option>
+                        <option value="Manchester, UK">Manchester, UK</option>
+                        <option value="Birmingham, UK">Birmingham, UK</option>
+                        <option value="Liverpool, UK">Liverpool, UK</option>
+                        <option value="Edinburgh, UK">Edinburgh, UK</option>
+                        
+                        <!-- Canada -->
+                        <option value="Toronto, Canada">Toronto, Canada</option>
+                        <option value="Vancouver, Canada">Vancouver, Canada</option>
+                        <option value="Montreal, Canada">Montreal, Canada</option>
+                        
+                        <!-- Australia -->
+                        <option value="Sydney, Australia">Sydney, Australia</option>
+                        <option value="Melbourne, Australia">Melbourne, Australia</option>
+                        <option value="Brisbane, Australia">Brisbane, Australia</option>
+                        
+                        <!-- South Africa -->
+                        <option value="Cape Town, South Africa">Cape Town, South Africa</option>
+                        <option value="Johannesburg, South Africa">Johannesburg, South Africa</option>
+                        <option value="Durban, South Africa">Durban, South Africa</option>
+                        
+                        <!-- Ghana -->
+                        <option value="Accra, Ghana">Accra, Ghana</option>
+                        <option value="Kumasi, Ghana">Kumasi, Ghana</option>
+                        
+                        <!-- Kenya -->
+                        <option value="Nairobi, Kenya">Nairobi, Kenya</option>
+                        <option value="Mombasa, Kenya">Mombasa, Kenya</option>
+                        
+                        <!-- India -->
+                        <option value="Mumbai, India">Mumbai, India</option>
+                        <option value="Delhi, India">Delhi, India</option>
+                        <option value="Bangalore, India">Bangalore, India</option>
+                    </datalist>
+                </div>
+                
+                <div class="input-group">
+                    <label><i class="fas fa-store"></i> Business Type</label>
+                    <select id="businessType">
+                        <optgroup label="Food & Dining">
+                            <option value="restaurant">Restaurants</option>
+                            <option value="cafe">Cafes & Coffee Shops</option>
+                            <option value="bakery">Bakeries</option>
+                            <option value="bar">Bars & Pubs</option>
+                            <option value="fastfood">Fast Food</option>
+                        </optgroup>
+                        
+                        <optgroup label="Health & Beauty">
+                            <option value="salon">Beauty Salons</option>
+                            <option value="barbershop">Barbershops</option>
+                            <option value="spa">Spas & Wellness</option>
+                            <option value="clinic">Medical Clinics</option>
+                            <option value="dentist">Dentists</option>
+                            <option value="pharmacy">Pharmacies</option>
+                            <option value="gym">Gyms & Fitness</option>
+                        </optgroup>
+                        
+                        <optgroup label="Professional Services">
+                            <option value="lawyer">Law Firms</option>
+                            <option value="accountant">Accountants</option>
+                            <option value="realtor">Real Estate</option>
+                            <option value="consultant">Consultants</option>
+                            <option value="insurance">Insurance Agents</option>
+                        </optgroup>
+                        
+                        <optgroup label="Retail & Shopping">
+                            <option value="shop">General Retail</option>
+                            <option value="clothing">Clothing Stores</option>
+                            <option value="electronics">Electronics</option>
+                            <option value="furniture">Furniture Stores</option>
+                            <option value="jewelry">Jewelry Stores</option>
+                            <option value="bookstore">Bookstores</option>
+                        </optgroup>
+                        
+                        <optgroup label="Services">
+                            <option value="mechanic">Auto Repair</option>
+                            <option value="plumber">Plumbers</option>
+                            <option value="electrician">Electricians</option>
+                            <option value="cleaner">Cleaning Services</option>
+                            <option value="photographer">Photographers</option>
+                            <option value="florist">Florists</option>
+                        </optgroup>
+                        
+                        <optgroup label="Hospitality">
+                            <option value="hotel">Hotels</option>
+                            <option value="guesthouse">Guest Houses</option>
+                            <option value="travel">Travel Agencies</option>
+                        </optgroup>
+                        
+                        <optgroup label="Education & Training">
+                            <option value="school">Schools</option>
+                            <option value="tutor">Tutoring Centers</option>
+                            <option value="training">Training Centers</option>
+                        </optgroup>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label><i class="fas fa-circle"></i> Search Radius</label>
+                    <select id="radiusSelect">
+                        <option value="2">2 km</option>
+                        <option value="5">5 km</option>
+                        <option value="10" selected>10 km</option>
+                        <option value="20">20 km</option>
+                        <option value="50">50 km</option>
+                        <option value="100">100 km</option>
+                    </select>
+                </div>
+
+                <button class="btn-primary" onclick="searchBusinesses()">
+                    <i class="fas fa-search"></i>
+                    Find Leads
+                </button>
+            </div>
+
+            <div class="results-section">
+                <div class="stats-bar">
+                    <div class="stat">
+                        <span class="stat-number" id="totalFound">0</span>
+                        <span class="stat-label">Found</span>
+                    </div>
+                    <div class="stat hot">
+                        <span class="stat-number" id="hotLeads">0</span>
+                        <span class="stat-label">Hot Leads</span>
+                    </div>
+                    <div class="stat warm">
+                        <span class="stat-number" id="warmLeads">0</span>
+                        <span class="stat-label">Warm Leads</span>
+                    </div>
+                </div>
+
+                <div class="sort-controls" id="sortControls" style="display: none;">
+                    <label><i class="fas fa-sort"></i> Sort by:</label>
+                    <select id="sortSelect" onchange="sortResults()">
+                        <option value="leadScore">Lead Priority (Hot First)</option>
+                        <option value="name">Business Name (A-Z)</option>
+                        <option value="hasWebsite">Website Status</option>
+                        <option value="rating">Rating (High to Low)</option>
+                    </select>
+                </div>
+
+                <div class="results-container" id="resultsContainer">
+                    <div class="placeholder">
+                        <i class="fas fa-search-dollar"></i>
+                        <p>Enter location and business type to start finding leads</p>
+                    </div>
+                </div>
+
+                <div class="export-section" id="exportSection" style="display: none;">
+                    <button class="btn-secondary" onclick="exportToExcel()">
+                        <i class="fas fa-file-excel"></i>
+                        Export Excel
+                    </button>
+                    <button class="btn-secondary" onclick="exportToCSV()">
+                        <i class="fas fa-download"></i>
+                        Export CSV
+                    </button>
+                    <button class="btn-secondary" onclick="copyEmails()">
+                        <i class="fas fa-copy"></i>
+                        Copy Leads
+                    </button>
+                    <button class="btn-secondary" onclick="copyEmailsOnly()">
+                        <i class="fas fa-envelope"></i>
+                        Emails Only
+                    </button>
+                    <button class="btn-secondary" onclick="window.open('contact-strategies.html', '_blank')">
+                        <i class="fas fa-comments"></i>
+                        Contact Scripts
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="disclaimer">
+            <i class="fas fa-info-circle"></i>
+            This tool helps identify potential web development opportunities
+        </div>
+
+        <div class="back-link">
+            <a href="../../index.html">
+                <i class="fas fa-arrow-left"></i>
+                Back to Tools
+            </a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
